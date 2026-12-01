@@ -18,4 +18,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: leanprover/lean-action@v1
-      - uses: leanprover-community/docgen-action@v1
+      # Disabled to avoid runner OOM when building Mathlib API docs
+      # - uses: leanprover-community/docgen-action@v1
